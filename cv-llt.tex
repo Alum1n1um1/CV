@@ -63,14 +63,40 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+\newcommand{\frflag}{%
+  \raisebox{1.5pt}{\begin{tikzpicture}[baseline={(current bounding box.center)},scale=0.095]
+    \fill[blue!80!black] (0,0) rectangle (2,4);
+    \fill[white]         (2,0) rectangle (4,4);
+    \fill[red!80!black]  (4,0) rectangle (6,4);
+  \end{tikzpicture}}%
+}
+\newcommand{\gbflag}{%
+  \raisebox{1.5pt}{\begin{tikzpicture}[baseline={(current bounding box.center)},scale=0.095]
+    \fill[blue!80!black] (0,0) rectangle (6,4);
+    \draw[white,line width=3.5pt]  (0,0) -- (6,4);
+    \draw[white,line width=3.5pt]  (0,4) -- (6,0);
+    \draw[red!90,line width=1.8pt] (0,0) -- (6,4);
+    \draw[red!90,line width=1.8pt] (0,4) -- (6,0);
+    \fill[white]        (2.4,0)  rectangle (3.6,4);
+    \fill[white]        (0,1.4)  rectangle (6,2.6);
+    \fill[red!90!black] (2.65,0) rectangle (3.35,4);
+    \fill[red!90!black] (0,1.65) rectangle (6,2.35);
+  \end{tikzpicture}}%
+}
+\newcommand{\jpflag}{%
+  \raisebox{1.5pt}{\begin{tikzpicture}[baseline={(current bounding box.center)},scale=0.095]
+    \fill[white] (0,0) rectangle (6,4);
+    \draw[gray!40,line width=0.3pt] (0,0) rectangle (6,4);
+    \fill[red!90!black] (3,2) circle (1.2);
+  \end{tikzpicture}}%
+}
 
 \leftheader{%
   {\LARGE\bfseries\sffamily Célian Bellengé\hfill Stagiaire Ingénieur Cybersécurité}
 
-  \makefield{\faEnvelope[regular]}{\href{mailto:celian.bellenge@gmail.com}{\texttt{celian.bellenge@gmail.com}}}\\[0.3ex]
-  \makefield{\faPhone}{\texttt{(+1) (581) 668-7667} \quad \makebox[1.5em]{\color{MarkerColour!80!black}\faPhone}\texttt{(+33) 07 83 41 53 72}}\\[0.3ex]
+  \makefield{\faEnvelope[regular]}{\href{mailto:celian.bellenge@gmail.com}{\texttt{celian.bellenge@gmail.com}} \quad \makebox[1.5em]{\color{MarkerColour!80!black}\faPhone}\texttt{(+1) (581) 668-7667} \quad \makebox[1.5em]{\color{MarkerColour!80!black}\faPhone}\texttt{(+33) 07 83 41 53 72}}\\[0.3ex]
   \makefield{\faGithub}{\href{https://github.com/Alum1n1um1}{\texttt{github.com/Alum1n1um1}} \quad \makebox[1.5em]{\color{MarkerColour!80!black}\faLinkedin}\href{https://www.linkedin.com/in/célian-bellengé-8a2689295/}{\texttt{linkedin.com/in/célian-bellengé}}}\\[0.3ex]
-  \makefield{\faMapMarker}{\texttt{Mesnil-Raoul, France} \quad \makebox[1.5em]{\color{MarkerColour!80!black}\faMapMarker}\texttt{Le Havre, France}}
+  \makefield{\faMapMarker}{\texttt{Mesnil-Raoul, France} \quad \makebox[1.5em]{\color{MarkerColour!80!black}\faMapMarker}\texttt{Le Havre, France} \quad \makebox[1.5em]{\color{MarkerColour!80!black}\faGlobe}\gbflag~\textbf{Anglais} C1 --- TOEIC 885/990}
 }
 
 \rightheader{~}
@@ -88,8 +114,6 @@
 \makerubric{education}
 
 \makerubric{skills}
-\needspace{9\baselineskip}
-\makerubric{languages}
 \makerubric{misc}
 \makerubric{hobbies}
 

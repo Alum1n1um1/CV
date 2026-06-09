@@ -35,7 +35,7 @@
 
 \newcommand{\smallcaps}[1]{\textsc{\lowercase{#1}}}
 
-\RequirePackage[a4paper,nohead,nofoot,hmargin=2.25cm,vmargin=2cm]{geometry}
+\RequirePackage[a4paper,nohead,nofoot,hmargin=1.7cm,vmargin=1.4cm]{geometry}
 \RequirePackage{relsize}
 \RequirePackage[dvipsnames,svgnames]{xcolor}
 \RequirePackage{tikz}
@@ -80,11 +80,11 @@
 \headerscale{1}
 %\setlength{\headerspace}{6pt}
 \rubricfont{\Large\bfseries\sffamily}
-\setlength{\rubricspace}{2pt}
+\setlength{\rubricspace}{1pt}
 %\setlength{\rubricafterspace}{-9pt}
-\setlength{\rubricafterspace}{-3pt}
-\setlength{\subrubricspace}{3pt}
-\setlength{\subrubricbeforespace}{4pt}
+\setlength{\rubricafterspace}{-9pt}
+\setlength{\subrubricspace}{2pt}
+\setlength{\subrubricbeforespace}{2pt}
 \def\@@rubrichead#1{%
   \begin{tikzpicture}[baseline]%
   \shade[left color=MarkerColour!80!black, right color=white] rectangle (\@almosttextwidth,2.5pt);
@@ -100,7 +100,7 @@
 
 \keyalignment{r}
 \rubricalignment{l}
-\renewcommand{\arraystretch}{1.25}
+\renewcommand{\arraystretch}{1.1}
 \urlstyle{tt}
 
 \newcommand{\prefixmarker}[1]{\def\@prefixmarker{#1}}
@@ -112,7 +112,7 @@
   \hspace*{1ex}%
 }
 
-\newcommand{\makerubrichead}[1]{\vskip\baselineskip\@@rubrichead{#1}}
+\newcommand{\makerubrichead}[1]{\vskip 0.2\baselineskip\@@rubrichead{#1}}
 
 \defbibheading{subbibliography}{\vskip\subrubricbeforespace{\@subrubricfont\hspace{3pt}#1}\par}
 

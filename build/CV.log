@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.5.2)  5 DEC 2026 12:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.5.2)  5 DEC 2026 12:34
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1276,14 +1276,14 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
-* h-part:(L,W,R)=(48.36958pt, 500.7687pt, 48.36958pt)
+* h-part:(L,W,R)=(31.2982pt, 534.91147pt, 31.2982pt)
 * v-part:(T,H,B)=(28.45274pt, 788.14136pt, 28.45274pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
-* \textwidth=500.7687pt
+* \textwidth=534.91147pt
 * \textheight=788.14136pt
-* \oddsidemargin=-23.9004pt
-* \evensidemargin=-23.9004pt
+* \oddsidemargin=-40.97179pt
+* \evensidemargin=-40.97179pt
 * \topmargin=-43.81725pt
 * \headheight=0.0pt
 * \headsep=0.0pt
@@ -1343,10 +1343,8 @@ LaTeX Font Info:    Font shape `T1/Cochineal-OsF/b/n' will be
 File: photo.jpg Graphic file (type jpg)
 <use photo.jpg>
 Package pdftex.def Info: photo.jpg  used on input line 140.
-(pdftex.def)             Requested size: 57.4536pt x 57.45216pt.
+(pdftex.def)             Requested size: 57.45302pt x 57.45216pt.
 LaTeX Font Info:    Font shape `T1/Cochineal-OsF/m/n' will be
-(Font)              scaled to size 10.0pt on input line 143.
-LaTeX Font Info:    Font shape `T1/Cochineal-OsF/b/n' will be
 (Font)              scaled to size 10.0pt on input line 143.
 
 (employment.tex
@@ -1380,7 +1378,7 @@ Package logreq Info: Writing requests to 'CV.run.xml'.
 Here is how much of TeX's memory you used:
  39738 strings out of 467871
  810939 string characters out of 5418377
- 1628362 words of memory out of 5000000
+ 1628370 words of memory out of 5000000
  67957 multiletter control sequences out of 15000+600000
  875288 words of font info for 81 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -1398,7 +1396,7 @@ a/AppData/Local/Programs/MiKTeX/fonts/type1/public/inconsolata/Inconsolata-zi4r
 .pfb><C:/Users/celia/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/
 cm/cmsy10.pfb>
 Output written on C:\Users\celia\Documents\Stages\Recherche\CV_FR\build\CV.pdf 
-(1 page, 695926 bytes).
+(1 page, 694166 bytes).
 PDF statistics:
  112 PDF objects out of 1000 (max. 8388607)
  7 named destinations out of 1000 (max. 500000)

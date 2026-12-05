@@ -98,6 +98,26 @@
 
 \newcommand{\makefield}[2]{\makebox[1.5em]{\color{MarkerColour!80!black}#1} #2\hspace{2em}}
 
+%% Column-aligned variant: #1=icon, #2=length register giving the column width, #3=content
+\newcommand{\makefieldw}[3]{\makebox[1.5em]{\color{MarkerColour!80!black}#1}\makebox[#2][l]{#3}\hspace{2em}}
+
+%% Sets length register #1 to the wider of the natural widths of #2 and #3
+\newlength{\fieldtmpa}
+\newlength{\fieldtmpb}
+\newcommand{\setmaxwidth}[3]{%
+  \settowidth{\fieldtmpa}{#2}%
+  \settowidth{\fieldtmpb}{#3}%
+  \ifdim\fieldtmpa>\fieldtmpb
+    \setlength{#1}{\fieldtmpa}%
+  \else
+    \setlength{#1}{\fieldtmpb}%
+  \fi
+}
+
+\RequirePackage{graphicx}
+\newsavebox{\titlebox}
+\newsavebox{\lhbox}
+
 \keyalignment{r}
 \rubricalignment{l}
 \renewcommand{\arraystretch}{1.1}

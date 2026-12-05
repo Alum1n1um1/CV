@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.5.2)  9 JUN 2026 10:46
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.5.2)  6 JUL 2026 14:05
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -963,6 +963,11 @@ File: csquotes.cfg
 (C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/xpatch\xpatch.sty
 Package: xpatch 2020/03/25 v0.3a Extending etoolbox patching commands
 )
+\fieldtmpa=\skip91
+\fieldtmpb=\skip92
+\titlebox=\box91
+\lhbox=\box92
+
 (C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/needspace\needspace.sty
 Package: needspace 2025/03/13 v1.3e reserve vertical space
 ) (C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
@@ -1063,9 +1068,11 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 84.
 )
-\Hy@SectionHShift=\skip91
+\Hy@SectionHShift=\skip93
 ))
-(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xfp\xfp.sty
+Package: xfp 2025-10-09 L3 Floating point unit
+) (C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 )
 (C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/cochineal\cochineal.sty
@@ -1140,19 +1147,72 @@ Package: zi4 2019/05/17 v1.12
 `inconsolata-zi4' v1.12, 2019/05/17 Text macros for Inconsolata (msharpe)
 \zifour@ocount=\count473
 )
-Include comment 'fullonly' Including 'fullonly' comment.
+Include comment 'fullonly'
+\fieldcolA=\skip94
+\fieldcolB=\skip95
+\fieldcolC=\skip96
+LaTeX Font Info:    Trying to load font information for T1+zi4 on input line 98
+.
+
+(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/inconsolata\t1zi4.fd
+File: t1zi4.fd 2018/01/14 T1/zi4 (Inconsolata)
+)
+LaTeX Font Info:    Font shape `T1/zi4/m/n' will be
+(Font)              scaled to size 9.85492pt on input line 98.
+LaTeX Font Info:    Font shape `T1/Cochineal-TLF/b/n' will be
+(Font)              scaled to size 10.95pt on input line 98.
+\blockheight=\skip97
+LaTeX Font Info:    Font shape `T1/Cochineal-TLF/m/n' will be
+(Font)              scaled to size 17.28pt on input line 114.
+LaTeX Font Info:    Font shape `T1/Cochineal-TLF/b/n' will be
+(Font)              scaled to size 17.28pt on input line 114.
+LaTeX Font Info:    Trying to load font information for T1+Cabin-TLF on input l
+ine 114.
+
+(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/cabin\t1cabin-tlf.fd
+File: T1Cabin-TLF.fd 2020/07/15 (autoinst) Font definitions for T1/Cabin-TLF.
+)
+LaTeX Font Info:    Font shape `T1/Cabin-TLF/b/n' aliased to
+(Font)              `T1/Cabin-TLF/bold/n' on input line 114.
+LaTeX Font Info:    Font shape `T1/Cabin-TLF/bold/n' will be
+(Font)              scaled to size 17.28pt on input line 114.
+LaTeX Font Info:    Trying to load font information for U+fontawesomefree1 on i
+nput line 114.
+
+(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontaweso
+mefree1.fd)
+LaTeX Font Info:    Trying to load font information for U+fontawesomefree2 on i
+nput line 114.
+
+(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontaweso
+mefree2.fd)
+LaTeX Font Info:    Trying to load font information for U+fontawesomebrands0 on
+ input line 114.
+
+(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontaweso
+mebrands0.fd)
+LaTeX Font Info:    Font shape `U/fontawesomebrands0/solid/n' in size <10.95> n
+ot available
+(Font)              Font shape `U/fontawesomebrands0/regular/n' tried instead o
+n input line 114.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <10.95> on input line 114.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 114.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 114.
+ Including 'fullonly' comment.
 \openout4 = `comment.cut'.
 
-
-Straight input of comment.cut.
+ Straight input of comment.cut.
 (C:\Users\celia\Documents\Stages\Recherche\CV_FR\build\comment.cut)
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 Package csquotes Info: Redefining alias 'default' -> 'english'.
-LaTeX Info: Redefining \oldstylenums on input line 110.
+LaTeX Info: Redefining \oldstylenums on input line 137.
 LaTeX Font Info:    Trying to load font information for T1+Cochineal-OsF on inp
-ut line 110.
+ut line 137.
 
 (C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/cochineal\t1cochineal-o
 sf.fd
@@ -1160,35 +1220,35 @@ File: T1Cochineal-OsF.fd 2016/01/19 (msharpe) Font definitions for T1/Cochineal
 -OsF.
 )
 LaTeX Font Info:    Font shape `T1/Cochineal-OsF/m/n' will be
-(Font)              scaled to size 10.95pt on input line 110.
+(Font)              scaled to size 10.95pt on input line 137.
  (C:\Users\celia\Documents\Stages\Recherche\CV_FR\build\CV.aux)
 \openout1 = `CV.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 110.
-LaTeX Font Info:    ... okay on input line 110.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 110.
-LaTeX Font Info:    ... okay on input line 110.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 110.
-LaTeX Font Info:    ... okay on input line 110.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 110.
-LaTeX Font Info:    ... okay on input line 110.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 110.
-LaTeX Font Info:    ... okay on input line 110.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 110.
-LaTeX Font Info:    ... okay on input line 110.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 110.
-LaTeX Font Info:    ... okay on input line 110.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 110.
-LaTeX Font Info:    ... okay on input line 110.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 110.
-LaTeX Font Info:    ... okay on input line 110.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 137.
+LaTeX Font Info:    ... okay on input line 137.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 137.
+LaTeX Font Info:    ... okay on input line 137.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 137.
+LaTeX Font Info:    ... okay on input line 137.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 137.
+LaTeX Font Info:    ... okay on input line 137.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 137.
+LaTeX Font Info:    ... okay on input line 137.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 137.
+LaTeX Font Info:    ... okay on input line 137.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 137.
+LaTeX Font Info:    ... okay on input line 137.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 137.
+LaTeX Font Info:    ... okay on input line 137.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 137.
+LaTeX Font Info:    ... okay on input line 137.
 
 (C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
 ii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count474
 \scratchdimen=\dimen279
-\scratchbox=\box91
+\scratchbox=\box93
 \nofMPsegments=\count475
 \nofMParguments=\count476
 \everyMPshowfont=\toks45
@@ -1258,9 +1318,9 @@ Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'CV.bbl' not found.
 
 No file CV.bbl.
-Package biblatex Info: Reference section=0 on input line 110.
-Package biblatex Info: Reference segment=0 on input line 110.
-Package hyperref Info: Link coloring ON on input line 110.
+Package biblatex Info: Reference section=0 on input line 137.
+Package biblatex Info: Reference segment=0 on input line 137.
+Package hyperref Info: Link coloring ON on input line 137.
 (C:\Users\celia\Documents\Stages\Recherche\CV_FR\build\CV.out)
 (C:\Users\celia\Documents\Stages\Recherche\CV_FR\build\CV.out)
 \@outlinefile=\write6
@@ -1274,60 +1334,18 @@ Package: upquote 2012/04/19 v1.3 upright-quote and grave-accent glyphs in verba
 tim
 )
 LaTeX Font Info:    Font shape `T1/Cochineal-OsF/m/n' will be
-(Font)              scaled to size 17.28pt on input line 111.
+(Font)              scaled to size 17.28pt on input line 140.
 LaTeX Font Info:    Font shape `T1/Cochineal-OsF/b/n' will be
-(Font)              scaled to size 17.28pt on input line 111.
-LaTeX Font Info:    Trying to load font information for T1+Cabin-TLF on input l
-ine 111.
-
-(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/cabin\t1cabin-tlf.fd
-File: T1Cabin-TLF.fd 2020/07/15 (autoinst) Font definitions for T1/Cabin-TLF.
-)
-LaTeX Font Info:    Font shape `T1/Cabin-TLF/b/n' aliased to
-(Font)              `T1/Cabin-TLF/bold/n' on input line 111.
-LaTeX Font Info:    Font shape `T1/Cabin-TLF/bold/n' will be
-(Font)              scaled to size 17.28pt on input line 111.
-LaTeX Font Info:    Trying to load font information for U+fontawesomefree1 on i
-nput line 111.
-
-(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontaweso
-mefree1.fd)
-LaTeX Font Info:    Trying to load font information for T1+zi4 on input line 11
-1.
-
-(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/inconsolata\t1zi4.fd
-File: t1zi4.fd 2018/01/14 T1/zi4 (Inconsolata)
-)
-LaTeX Font Info:    Font shape `T1/zi4/m/n' will be
-(Font)              scaled to size 9.85492pt on input line 111.
-LaTeX Font Info:    Trying to load font information for U+fontawesomefree2 on i
-nput line 111.
-
-(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontaweso
-mefree2.fd)
-LaTeX Font Info:    Trying to load font information for U+fontawesomebrands0 on
- input line 111.
-
-(C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontaweso
-mebrands0.fd)
-LaTeX Font Info:    Font shape `U/fontawesomebrands0/solid/n' in size <10.95> n
-ot available
-(Font)              Font shape `U/fontawesomebrands0/regular/n' tried instead o
-n input line 111.
+(Font)              scaled to size 17.28pt on input line 140.
 LaTeX Font Info:    Font shape `T1/Cochineal-OsF/b/n' will be
-(Font)              scaled to size 10.95pt on input line 111.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <10.95> on input line 111.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 111.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 111.
-<photo.jpg, id=33, 639.38875pt x 639.38875pt>
+(Font)              scaled to size 10.95pt on input line 140.
+<photo.jpg, id=35, 639.38875pt x 639.38875pt>
 File: photo.jpg Graphic file (type jpg)
 <use photo.jpg>
-Package pdftex.def Info: photo.jpg  used on input line 111.
-(pdftex.def)             Requested size: 65.10237pt x 65.09386pt.
- (employment.tex
+Package pdftex.def Info: photo.jpg  used on input line 140.
+(pdftex.def)             Requested size: 57.4536pt x 57.44493pt.
+
+(employment.tex
 (C:\Users\celia\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontaweso
 mefree0.fd)) (employment.tex) (employment.tex) (employment.tex) (education.tex)
 (education.tex) (education.tex) (education.tex) (skills.tex) (skills.tex)
@@ -1339,10 +1357,10 @@ a/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/cabin/cbn_i3ioen.enc}{C:/Users/
 celia/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free1.enc}{
 C:/Users/celia/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/inconsolata/i4-t1-
 5.enc}{C:/Users/celia/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome
-5/fa5free2.enc}{C:/Users/celia/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fo
-ntawesome5/fa5brands0.enc}{C:/Users/celia/AppData/Local/Programs/MiKTeX/fonts/e
-nc/dvips/cochineal/coch_qyvxxn.enc}{C:/Users/celia/AppData/Local/Programs/MiKTe
-X/fonts/enc/dvips/cochineal/coch_mzvjrl.enc}{C:/Users/celia/AppData/Local/Progr
+5/fa5free2.enc}{C:/Users/celia/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/co
+chineal/coch_qyvxxn.enc}{C:/Users/celia/AppData/Local/Programs/MiKTeX/fonts/enc
+/dvips/cochineal/coch_mzvjrl.enc}{C:/Users/celia/AppData/Local/Programs/MiKTeX/
+fonts/enc/dvips/fontawesome5/fa5brands0.enc}{C:/Users/celia/AppData/Local/Progr
 ams/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free0.enc} <./photo.jpg>]
 (C:\Users\celia\Documents\Stages\Recherche\CV_FR\build\CV.aux)
  ***********
@@ -1356,11 +1374,11 @@ Package logreq Info: Writing requests to 'CV.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 39714 strings out of 467871
- 810396 string characters out of 5418377
- 1624350 words of memory out of 5000000
- 67939 multiletter control sequences out of 15000+600000
- 842297 words of font info for 79 fonts, out of 8000000 for 9000
+ 39734 strings out of 467871
+ 810830 string characters out of 5418377
+ 1624352 words of memory out of 5000000
+ 67955 multiletter control sequences out of 15000+600000
+ 846650 words of font info for 78 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  100i,11n,108p,1201b,1801s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/celia/AppData/Local/Programs/MiKTeX/fonts/type1/impallari/cabin/Cab
@@ -1374,9 +1392,9 @@ some5Free-Regular.pfb><C:/Users/celia/AppData/Local/Programs/MiKTeX/fonts/type1
 rograms/MiKTeX/fonts/type1/public/inconsolata/Inconsolata-zi4r.pfb><C:/Users/ce
 lia/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
 Output written on C:\Users\celia\Documents\Stages\Recherche\CV_FR\build\CV.pdf 
-(1 page, 322376 bytes).
+(1 page, 320898 bytes).
 PDF statistics:
- 105 PDF objects out of 1000 (max. 8388607)
+ 107 PDF objects out of 1000 (max. 8388607)
  7 named destinations out of 1000 (max. 500000)
  120 words of extra memory for PDF output out of 10000 (max. 10000000)
 

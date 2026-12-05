@@ -1,2 +1,2 @@
 \photo[r]{photo.jpg}
-\photoscale{0.13}
+\photoscale{\blockheightratio}
